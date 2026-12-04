@@ -8,7 +8,7 @@ Seven-Day Desk-Break Plan — one short routine a day for office workers, five m
 
 ## The plan
 
-Each day names its exact moves, how long to hold or repeat them, and when in the workday to do it. Every day ends with the same eye rest and breathing reset. All moves are gentle, done seated or standing at the desk — no risky positions, no equipment, nothing that needs supervision.
+Each day names its exact moves, how long to hold or repeat them, and when in the workday to do it. Every day ends with the same eye rest and breathing reset, and each full routine takes about four to five minutes. All moves are gentle, done seated or standing at the desk — no risky positions, no equipment, nothing that needs supervision.
 
 - **Day 1 — Neck:** shoulder rolls, slow neck half-circles, chin tucks.
 - **Day 2 — Shoulders:** shrugs, small arm circles, shoulder-blade squeezes.
